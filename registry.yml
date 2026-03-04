@@ -1,0 +1,26 @@
+author: obra
+license: MIT
+category: planning
+stability: beta
+tags: [planning, tdd, implementation, tasks, workflow]
+agents: [claude, cursor, windsurf, copilot]
+languages: [any]
+min_symposia_version: ">=0.5.0"
+
+when_to_use: writing implementation plans from specs, breaking down multi-step tasks before coding, producing TDD-ordered task lists
+not_when: already mid-implementation, making small single-file changes, hotfixes
+
+scenarios:
+  - Writing a full implementation plan from a feature spec before writing any code
+  - Breaking down a complex feature into bite-sized TDD tasks with exact file paths and code
+  - Handing off a structured plan to a subagent or parallel session for execution
+
+problems:
+  - Plans are too vague and lack the detail needed for autonomous execution
+  - Agents jump into code without a structured plan, causing rework and context drift
+  - Task steps are too large, making it hard to verify progress or isolate failures
+
+depends_on: []
+complements: [superpowers-subagent-workflow, superpowers-plan-execution]
+conflicts_with: []
+supersedes: null

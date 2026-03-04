@@ -1,0 +1,16 @@
+name: superpowers-plan-writing
+version: 1.0.0
+description: Write detailed, TDD-driven implementation plans before touching code
+files:
+  - path: files/QUICK_REFERENCE.md
+    dest: .claude/docs/superpowers-plan-writing/QUICK_REFERENCE.md
+instructions:
+  - targets:
+      claude: CLAUDE.md
+      cursor: .cursorrules
+      copilot: .github/copilot-instructions.md
+      default: AGENTS.md
+    content: |
+      ## Plan Writing
+
+      When given a spec or requirements for a multi-step task, use the plan-writing workflow before touching code. See `.claude/docs/superpowers-plan-writing/QUICK_REFERENCE.md` for the task structure, TDD granularity, plan header format, and execution handoff procedure.
